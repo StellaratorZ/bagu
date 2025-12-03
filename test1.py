@@ -73,3 +73,40 @@ W = train(num_epochs,batch_size,validate_every,W0,X_train,Y_train,X_test,Y_test,
 
 
 
+
+
+
+
+
+
+
+
+# GitHub 创建空仓库
+
+# VS Code
+
+# git init
+
+# git remote add origin ...
+
+# git add .
+
+# git commit -m "first commit"
+
+# git push -u origin main
+
+# 创建 dev 分支
+
+# git checkout -b dev
+
+# 修改
+
+# git add .
+
+# git commit -m ...
+
+# git push -u origin dev
+
+# 下载 main
+
+# git clone -b main 仓库地址
